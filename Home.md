@@ -1,3 +1,5 @@
+# Getting Started
+
 ### Enable Questions for space
 
 Enable Questions section on _Space Settings > Content Tools > Questions_ tab. 
