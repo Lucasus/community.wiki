@@ -21,5 +21,4 @@ Global settings are located in Confluence settings as separate section. Enable g
 
 When enabled, you will see new global Questions section:
 
-![intro_questions_global_section](https://user-images.githubusercontent.com/731629/75112611-b6edee80-5645-11ea-93e8-e4b755a9274f.png)
-
+![image](https://user-images.githubusercontent.com/731629/79070823-5fc8d980-7cd8-11ea-8850-be1308e89efe.png)
