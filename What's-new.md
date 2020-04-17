@@ -1,4 +1,4 @@
-### 22.04.2020 Connecting space to Slack channel
+### 12.04.2020 Connecting space to Slack channel
 
 Sending Slack notifications for newly asked questions
 
