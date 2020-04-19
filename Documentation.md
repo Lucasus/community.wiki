@@ -11,7 +11,7 @@ Questions section on space level:
 ![image](https://user-images.githubusercontent.com/731629/79681351-f84fe400-8219-11ea-8e6e-a5c2d80ac3ee.png)
 
 
-If you don't see these Questions sections, then go to settings page and check that you have both "Global Settings" and "Space settings" enabled:
+If you don't see these Questions sections, then go to settings page and check that you have both _Global Questions_ and _Space Questions_ enabled:
 
 ![image](https://user-images.githubusercontent.com/731629/79681520-31d51f00-821b-11ea-8ca2-bd8eef85da19.png)
 
