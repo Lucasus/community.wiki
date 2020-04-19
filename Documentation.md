@@ -2,7 +2,7 @@
 
 After installation, you should see new Questions section in both global navigation and in sidebar on every space. Global questions are stored in new space which _Questions and Answers_ app created. 
 
-Questions section on global level:
+Questions section on global level (or _Apps_ menu in new navigation UI):
 
 ![image](https://user-images.githubusercontent.com/731629/79681370-22090b00-821a-11ea-9c7e-bbee6e4d0d4b.png)
 
