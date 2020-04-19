@@ -25,3 +25,17 @@ If you turn off global "Space Questions" settings, then you can enable questions
 You will see new Questions section after you refresh the page:
 
 ![intro_questions_section](https://user-images.githubusercontent.com/731629/75112607-aa699600-5645-11ea-98f1-b26442cb79ed.png)
+
+### Working with questions
+
+Questions and Answers enforces some rules that are worth to know:
+
+* Questions and answers cannot be upvoted by their author,
+* Only question author can mark some answer as accepted,
+* Only author can edit his/her questions and answers,
+* Space admins can delete all questions and answers.
+
+
+
+
+
