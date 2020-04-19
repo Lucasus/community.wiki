@@ -1,28 +1,27 @@
 # Getting Started
 
-### Enable Questions for space
+After installation, you should see new Questions section in both global navigation and in sidebar on every space. Global questions are stored in new space which _Questions and Answers_ app created. 
 
-Enable Questions section on _Space Settings > Content Tools > Questions_ tab. 
+Questions section on global level:
+
+![image](https://user-images.githubusercontent.com/731629/79681370-22090b00-821a-11ea-9c7e-bbee6e4d0d4b.png)
+
+Questions section on space level:
+
+![image](https://user-images.githubusercontent.com/731629/79681351-f84fe400-8219-11ea-8e6e-a5c2d80ac3ee.png)
+
+
+If you don't see these Questions sections, then go to settings page and check that you have both "Global Settings" and "Space settings" enabled:
+
+![image](https://user-images.githubusercontent.com/731629/79681492-e9b5fc80-821a-11ea-843f-aa184063a226.png)
+
+
+### Enable Questions only for selected spaces
+
+If you turn off global "Space Questions" settings, then you can enable questions for individual spaces only. In order to enable questions for a space, go to  _Space Settings > Content Tools > Questions_ tab. 
 
 ![image](https://user-images.githubusercontent.com/731629/79070741-095b9b00-7cd8-11ea-898a-e8aeba49a9db.png)
 
 You will see new Questions section after you refresh the page:
 
 ![intro_questions_section](https://user-images.githubusercontent.com/731629/75112607-aa699600-5645-11ea-98f1-b26442cb79ed.png)
-
-***
-
-
-
-
-
-### Enable global Questions
-
-Global settings are located in Confluence settings as separate section. Enable global Questions section by selecting one of spaces with Questions enabled on Settings page:
-
-![image](https://user-images.githubusercontent.com/731629/79070682-b71a7a00-7cd7-11ea-8bfc-7c82cd3ab885.png)
-
-
-When enabled, you will see new global Questions section:
-
-![image](https://user-images.githubusercontent.com/731629/79070823-5fc8d980-7cd8-11ea-8850-be1308e89efe.png)
