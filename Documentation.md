@@ -15,6 +15,7 @@ If you don't see these Questions sections, then go to settings page and check th
 
 ![image](https://user-images.githubusercontent.com/731629/79681520-31d51f00-821b-11ea-8ca2-bd8eef85da19.png)
 
+&nbsp;
 ### Enable Questions only for selected spaces
 
 If you turn off global "Space Questions" settings, then you can enable questions for individual spaces only. In order to enable questions for a space, go to  _Space Settings > Content Tools > Questions_ tab. 
