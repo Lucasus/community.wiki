@@ -13,8 +13,7 @@ Questions section on space level:
 
 If you don't see these Questions sections, then go to settings page and check that you have both "Global Settings" and "Space settings" enabled:
 
-![image](https://user-images.githubusercontent.com/731629/79681492-e9b5fc80-821a-11ea-843f-aa184063a226.png)
-
+![image](https://user-images.githubusercontent.com/731629/79681520-31d51f00-821b-11ea-8ca2-bd8eef85da19.png)
 
 ### Enable Questions only for selected spaces
 
