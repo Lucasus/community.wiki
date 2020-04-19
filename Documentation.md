@@ -1,4 +1,4 @@
-# Getting Started
+### Getting Started
 
 After installation, you should see new Questions section in both global navigation and in sidebar on every space. Global questions are stored in new space which _Questions and Answers_ app created. 
 
