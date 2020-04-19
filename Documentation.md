@@ -26,6 +26,7 @@ You will see new Questions section after you refresh the page:
 
 ![intro_questions_section](https://user-images.githubusercontent.com/731629/75112607-aa699600-5645-11ea-98f1-b26442cb79ed.png)
 
+&nbsp;
 ### Working with questions
 
 Questions and Answers enforces some rules that are worth to know:
