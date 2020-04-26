@@ -1,3 +1,11 @@
+### 26.04.2020 New editor option: inserting panels
+
+You can now insert info panels to your questions and answers! See screenshot below:
+
+![image](https://user-images.githubusercontent.com/731629/80303279-775f9200-87af-11ea-96ee-773dc918e139.png)
+
+&nbsp;
+***
 ### 19.04.2020 Global settings improvements
 
 Global settings page has been redesigned. 
