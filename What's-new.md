@@ -1,8 +1,8 @@
-### 17.05.2020 Assigning tags to questions
+## 17.05.2020 Assigning tags to questions
 
 This is our biggest update so far. We've added ability to assign tags to questions. Going into details, this includes following functionalities:
 
-##### Assigning tags to questions
+### Assigning tags to questions
 Each question can have up to 5 tags. Tags can be assigned when creating/adding question. They are visible on questions list and in question details. See screenshots below:
 
 ![image](https://user-images.githubusercontent.com/731629/82226018-3da12780-9926-11ea-9ab8-e7011170efff.png)
@@ -12,25 +12,44 @@ Each question can have up to 5 tags. Tags can be assigned when creating/adding q
 ![image](https://user-images.githubusercontent.com/731629/82226156-6de8c600-9926-11ea-8c29-1ed2c40ce90d.png)
 
 
-##### Displaying tags
+### Displaying tags
 We added new tab where list of all tags available in space is displayed. Additionally you can see how many questions are tagged for each tag.
+
+![image](https://user-images.githubusercontent.com/731629/82226260-91137580-9926-11ea-9444-cc11534cae85.png)
+
 
 ##### Managing tags
 To make managing tags easier, we added possibility to create tags, update existing ones and delete them. You can add description to each tag as well. 
 
-There's also ability to merge tags. 
+Creating tags
 
-##### Filtering by tags
+![image](https://user-images.githubusercontent.com/731629/82226406-c28c4100-9926-11ea-89c0-2fd5bb2ec41e.png)
+
+
+Editing tags
+
+![image](https://user-images.githubusercontent.com/731629/82226484-d768d480-9926-11ea-8a3e-6a9d1c384665.png)
+
+
+Deleting tags
+
+![image](https://user-images.githubusercontent.com/731629/82226576-f49da300-9926-11ea-99b3-8f6cd8f29865.png)
+
+There's also ability to merge tags:
+
+![image](https://user-images.githubusercontent.com/731629/82226822-421a1000-9927-11ea-8272-9e4110897d32.png)
+
+
+
+### Filtering by tags
 Clicking on tag displays all questions tagged with it. Information about tag, including its description is displayed at the top.
 
+![image](https://user-images.githubusercontent.com/731629/82226870-52ca8600-9927-11ea-9361-9b13cc40b6e8.png)
 
 
-Adding descriptions to tags,
-Displaying list of tags (with questions count per tag),
-Filtering questions by tag
-
-
-### 26.04.2020 New editor option: inserting panels
+&nbsp;
+***
+## 26.04.2020 New editor option: inserting panels
 
 You can now insert info panels to your questions and answers! See screenshot below:
 
@@ -38,7 +57,7 @@ You can now insert info panels to your questions and answers! See screenshot bel
 
 &nbsp;
 ***
-### 19.04.2020 Global settings improvements
+## 19.04.2020 Global settings improvements
 
 Global settings page has been redesigned. 
 Major changes:
@@ -49,7 +68,7 @@ Major changes:
 
 &nbsp;
 ***
-### 12.04.2020 Connecting space to Slack channel
+## 12.04.2020 Connecting space to Slack channel
 
 Sending Slack notifications for newly asked questions
 
@@ -61,7 +80,7 @@ After enabled, Slack notification will be sent when new question is asked:
 
 &nbsp;
 ***
-### 15.03.2020 Attaching non-image files to questions/answers
+## 15.03.2020 Attaching non-image files to questions/answers
 
 ![image](https://user-images.githubusercontent.com/731629/76704048-9827c880-66d6-11ea-8633-ce9239e0929e.png)
 
