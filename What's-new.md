@@ -1,3 +1,35 @@
+### 17.05.2020 Assigning tags to questions
+
+This is our biggest update so far. We've added ability to assign tags to questions. Going into details, this includes following functionalities:
+
+##### Assigning tags to questions
+Each question can have up to 5 tags. Tags can be assigned when creating/adding question. They are visible on questions list and in question details. See screenshots below:
+
+![image](https://user-images.githubusercontent.com/731629/82226018-3da12780-9926-11ea-9ab8-e7011170efff.png)
+
+![image](https://user-images.githubusercontent.com/731629/82226096-59a4c900-9926-11ea-9c6c-d6936da4f324.png)
+
+![image](https://user-images.githubusercontent.com/731629/82226156-6de8c600-9926-11ea-8c29-1ed2c40ce90d.png)
+
+
+##### Displaying tags
+We added new tab where list of all tags available in space is displayed. Additionally you can see how many questions are tagged for each tag.
+
+##### Managing tags
+To make managing tags easier, we added possibility to create tags, update existing ones and delete them. You can add description to each tag as well. 
+
+There's also ability to merge tags. 
+
+##### Filtering by tags
+Clicking on tag displays all questions tagged with it. Information about tag, including its description is displayed at the top.
+
+
+
+Adding descriptions to tags,
+Displaying list of tags (with questions count per tag),
+Filtering questions by tag
+
+
 ### 26.04.2020 New editor option: inserting panels
 
 You can now insert info panels to your questions and answers! See screenshot below:
