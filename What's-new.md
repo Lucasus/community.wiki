@@ -18,24 +18,25 @@ We added new tab where list of all tags available in space is displayed. Additio
 ![image](https://user-images.githubusercontent.com/731629/82226260-91137580-9926-11ea-9444-cc11534cae85.png)
 
 
-##### Managing tags
+### Managing tags
 To make managing tags easier, we added possibility to create tags, update existing ones and delete them. You can add description to each tag as well. 
 
-Creating tags
+##### Creating tags
 
 ![image](https://user-images.githubusercontent.com/731629/82226406-c28c4100-9926-11ea-89c0-2fd5bb2ec41e.png)
 
 
-Editing tags
+##### Editing tags
 
 ![image](https://user-images.githubusercontent.com/731629/82226484-d768d480-9926-11ea-8a3e-6a9d1c384665.png)
 
 
-Deleting tags
+##### Deleting tags
 
 ![image](https://user-images.githubusercontent.com/731629/82226576-f49da300-9926-11ea-99b3-8f6cd8f29865.png)
 
-There's also ability to merge tags:
+##### Merging tags
+You can merge tag to another by editing it and changing label to another tag's one
 
 ![image](https://user-images.githubusercontent.com/731629/82226822-421a1000-9927-11ea-8272-9e4110897d32.png)
 
