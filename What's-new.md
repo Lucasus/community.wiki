@@ -3,7 +3,7 @@
 This is our biggest update so far. We've added ability to assign tags to questions. Going into details, this includes following functionalities:
 
 ### Assigning tags to questions
-Each question can have up to 5 tags. Tags can be assigned when creating/adding question. They are visible on questions list and in question details. See screenshots below:
+Each question can have up to 5 tags. Tags can be assigned when creating/editing question. They are visible on questions list and in question details. See screenshots below:
 
 ![image](https://user-images.githubusercontent.com/731629/82226018-3da12780-9926-11ea-9ab8-e7011170efff.png)
 
