@@ -1,3 +1,14 @@
+## 23.05.2020 Stability pack
+
+Number of smaller improvements and bug fixes was released this week:
+
+* Fixed editing tags with empty description,
+* Loading time of question page decreased by 0.5s on average,
+* Added max length validation for question title (maximum 230 characters),
+* Improved opening links included in question/answer/comment content,
+* Added support for Microsoft Edge browser. Supported browsers: Chrome, Firefox, Safari and Edge. Internet Explorer is still not supported
+&nbsp;
+***
 ## 17.05.2020 Assigning tags to questions
 
 This is our biggest update so far. We've added ability to assign tags to questions. Going into details, this includes following functionalities:
