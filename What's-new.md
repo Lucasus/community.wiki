@@ -1,6 +1,6 @@
 ## 23.05.2020 Stability pack
 
-Number of smaller improvements and bug fixes was released this week:
+Number of smaller improvements and bug fixes were released this week:
 
 * Fixed editing tags with empty description,
 * Loading time of question page decreased by 0.5s on average,
