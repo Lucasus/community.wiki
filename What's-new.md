@@ -1,3 +1,16 @@
+## 30.05.2020 New feature: searching, sorting and filtering questions now possible!
+
+You can now search, sort and filter questions:
+
+* Searching: Search by title, or search content of questions and answers with advanced search,
+* Filtering: Show all or only unanswered questions,
+* Sorting: Show latest questions or ones with most votes first
+
+![image](https://user-images.githubusercontent.com/731629/83336546-ae482c80-a2b4-11ea-9ef1-a8d0d88e9ccd.png)
+
+
+&nbsp;
+***
 ## 23.05.2020 Stability pack
 
 Number of smaller improvements and bug fixes were released this week:
