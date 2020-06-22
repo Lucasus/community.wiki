@@ -1,6 +1,6 @@
 ### Getting Started
 
-After installation, you should see new Questions section in both global navigation and in sidebar on every space. Global questions are stored in new space which _Questions and Answers_ app created. 
+After installation, you should see new Questions section in both global navigation and in sidebar on every space. Global questions are stored in new space which _Questions and Answers for Confluence_ app created. 
 
 Questions section on global level (or _Apps_ menu in new navigation UI):
 
@@ -29,7 +29,7 @@ You will see new Questions section after you refresh the page:
 &nbsp;
 ### Working with questions
 
-Questions and Answers enforces some rules that are worth to know:
+_Questions and Answers for Confluence_ enforces some rules that are worth to know:
 
 * Questions and answers cannot be upvoted by their author,
 * Only question author can mark some answer as accepted,
