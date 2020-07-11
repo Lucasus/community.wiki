@@ -1,3 +1,11 @@
+## 11.07.2020 Stability fixes
+
+* Fixed connecting to Slack from Safari browser
+* More clear info for user with no permissions to see questions in space
+* Improved performance of "load more" questions button
+
+&nbsp;
+***
 ## 30.05.2020 New feature: searching, sorting and filtering questions now possible!
 
 You can now search, sort and filter questions:
