@@ -4,6 +4,8 @@
 * Fixed problem with some channels not visible if number of Slack channels is more than 100,
 * Upvoting/unvoting: improved performance, stability and error handling
 
+&nbsp;
+***
 ## 11.07.2020 Stability fixes
 
 * Fixed connecting to Slack from Safari browser
