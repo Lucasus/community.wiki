@@ -1,3 +1,14 @@
+## 03.08.2020 Google Chat integration added
+
+It's now possible to send notifications about new questions to Google Chat room. This functionality can be enabled in space settings:
+
+![image](https://user-images.githubusercontent.com/731629/89202918-fe44b780-d5b3-11ea-88fa-237e9c71f656.png)
+
+After enabled, Google Chat notification will be sent when new question is asked:
+![image](https://user-images.githubusercontent.com/731629/89203124-511e6f00-d5b4-11ea-85b7-96ef9a33ce22.png)
+
+&nbsp;
+***
 ## 25.07.2020 Slack connection and voting improvements
 
 * Slack channels list is now searchable,
