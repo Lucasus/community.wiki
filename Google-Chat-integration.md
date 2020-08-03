@@ -28,7 +28,7 @@ Paste webhook and click _Connect_
 
 ![image](https://user-images.githubusercontent.com/731629/89203038-2cc29280-d5b4-11ea-88cd-94f300470817.png)
 
-And that's all :) You should now get notification about new questions to your Google Chat room, similar to one below:
+And that's all! You should now get notification about new questions to your Google Chat room, similar to one below:
 
 ![image](https://user-images.githubusercontent.com/731629/89203124-511e6f00-d5b4-11ea-85b7-96ef9a33ce22.png)
 
