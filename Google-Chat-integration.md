@@ -35,7 +35,7 @@ And that's all! You should now get notification about new questions to your Goog
 ### Limitations 
 
 All organizational units in your domain need to have bots enabled, otherwise Google Chat notifications won't work. 
-[Read more in limitations section](https://developers.google.com/hangouts/chat/how-tos/webhooks#limitations)
+[Read more](https://developers.google.com/hangouts/chat/how-tos/webhooks#limitations)
 
 ### Troubleshooting
 
