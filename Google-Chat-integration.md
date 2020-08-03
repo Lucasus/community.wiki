@@ -12,14 +12,25 @@ Then, you should see a form used to create new webhook (you'll need to click _Ad
 ![image](https://user-images.githubusercontent.com/731629/89202322-0ea86280-d5b3-11ea-8197-397294cdd24f.png)
 
 
-Created webhook should appear on a list of all webhooks defined for this room. Copy link of this webhook, we'll need it in step 2
+Created webhook should appear on a list of all webhooks defined for this room. Copy link of this webhook, we'll need it in next step
 
 ![image](https://user-images.githubusercontent.com/731629/89202430-37305c80-d5b3-11ea-90ef-249cd152817b.png)
 
 
-### Step 2: Connect
+#### Connect Confluence space to Google Chat room by using previously created webhook
 
+Now with webhook created, we can continue to the next step which is Confluence space configuration. 
+Open _Questions and Answers for Confluence_ space settings of space you'd want to connect. Press _Connect to Google Chat_ button
 
+![image](https://user-images.githubusercontent.com/731629/89202918-fe44b780-d5b3-11ea-88fa-237e9c71f656.png)
+
+Paste webhook and click _Connect_
+
+![image](https://user-images.githubusercontent.com/731629/89203038-2cc29280-d5b4-11ea-88cd-94f300470817.png)
+
+And that's all :) You should now get notification about new questions to your Google Chat room, similar to one below:
+
+![image](https://user-images.githubusercontent.com/731629/89203124-511e6f00-d5b4-11ea-85b7-96ef9a33ce22.png)
 
 ### Troubleshooting 
 
