@@ -32,8 +32,20 @@ And that's all :) You should now get notification about new questions to your Go
 
 ![image](https://user-images.githubusercontent.com/731629/89203124-511e6f00-d5b4-11ea-85b7-96ef9a33ce22.png)
 
-### Troubleshooting 
+### Limitations 
 
+All organizational units in your domain need to have bots enabled, otherwise Google Chat notifications won't work. 
+[Read more in limitations section](https://developers.google.com/hangouts/chat/how-tos/webhooks#limitations)
+
+### Troubleshooting
+
+##### Cannot create webhook
+Users need to have _Allow users to add and use incoming webhooks_ permission in order to be able to create webhooks. 
+Read more about it in [Turn on incoming webhooks in Chat](https://support.google.com/a/answer/7651360) section.
 
 
 ### References
+
+* [Using incoming webhooks in Google Chat](https://developers.google.com/hangouts/chat/how-tos/webhooks)
+* [Allowing Google Chat users to use bots](https://support.google.com/a/answer/7651360)
+
